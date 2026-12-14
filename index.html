@@ -1,0 +1,84 @@
+<!DOCTYPE html>  
+<html lang="en">  
+<head>  
+  <meta charset="UTF-8" />  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />  
+  <title>Git Cheat Sheet</title>  
+  <link rel="stylesheet" href="style.css" />  
+</head>  
+<body>  
+  <header>  
+    <h1>Git Cheat Sheet</h1>  
+    <p>Quick reference for everyday Git commands</p>  
+    <button id="themeToggle">Dark Mode</button>  
+  </header>  
+  
+  <main>  
+    <section class="card">  
+      <h2>Setup</h2>  
+      <ul>  
+        <li><code>git config --global user.name "Name"</code> Set your name</li>  
+        <li><code>git config --global user.email "you@x.com"</code> Set your email</li>  
+        <li><code>git init</code> Create a new repo</li>  
+        <li><code>git clone &lt;url&gt;</code> Copy a remote repo</li>  
+      </ul>  
+    </section>  
+  
+    <section class="card">  
+      <h2>Basics</h2>  
+      <ul>  
+        <li><code>git status</code> See what changed</li>  
+        <li><code>git add .</code> Stage all changes</li>  
+        <li><code>git commit -m "msg"</code> Save a snapshot</li>  
+        <li><code>git log --oneline</code> View history</li>  
+        <li><code>git diff</code> See unstaged changes</li>  
+      </ul>  
+    </section>  
+  
+    <section class="card">  
+      <h2>Branching</h2>  
+      <ul>  
+        <li><code>git branch</code> List branches</li>  
+        <li><code>git switch -c &lt;name&gt;</code> Create and switch to a branch</li>  
+        <li><code>git merge &lt;branch&gt;</code> Merge into the current branch</li>  
+        <li><code>git branch -d &lt;name&gt;</code> Delete a branch</li>  
+      </ul>  
+    </section>  
+  
+    <section class="card">  
+      <h2>Remotes</h2>  
+      <ul>  
+        <li><code>git remote add origin &lt;url&gt;</code> Connect to a remote</li>  
+        <li><code>git push -u origin main</code> First push</li>  
+        <li><code>git pull</code> Get and merge changes</li>  
+        <li><code>git fetch</code> Get changes without merging</li>  
+      </ul>  
+    </section>  
+  
+    <section class="card">  
+      <h2>Undo</h2>  
+      <ul>  
+        <li><code>git restore &lt;file&gt;</code> Discard changes</li>  
+        <li><code>git restore --staged &lt;file&gt;</code> Unstage a file</li>  
+        <li><code>git commit --amend</code> Edit the last commit</li>  
+        <li><code>git revert &lt;commit&gt;</code> Safely undo a commit</li>  
+      </ul>  
+    </section>  
+  
+    <section class="card">  
+      <h2>Stash</h2>  
+      <ul>  
+        <li><code>git stash</code> Save work for later</li>  
+        <li><code>git stash list</code> See stashes</li>  
+        <li><code>git stash pop</code> Bring work back</li>  
+      </ul>  
+    </section>  
+  </main>  
+  
+  <footer>  
+    <p>Made with HTML, CSS and Git</p>  
+  </footer>  
+  
+  <script src="script.js"></script>  
+</body>  
+</html>  
